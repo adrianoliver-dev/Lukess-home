@@ -7,7 +7,14 @@ const retiredStoreHosts = new Set([
 ])
 
 export function proxy(request: NextRequest) {
-  if (retiredStoreHosts.has(request.nextUrl.hostname.toLowerCase())) {
+  const forwardedHost = request.headers.get("x-forwarded-host") ?? request.headers.get("host")
+  const hostname = (forwardedHost ?? request.nextUrl.hostname)
+    .split(",")[0]
+    .trim()
+    .replace(/:\d+$/, "")
+    .toLowerCase()
+
+  if (retiredStoreHosts.has(hostname)) {
     return NextResponse.redirect(portfolioCase, 308)
   }
 
