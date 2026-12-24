@@ -28,48 +28,27 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    template: "%s | Lukess Home",
-    default: "Lukess Home - Ropa Masculina en Santa Cruz | Mercado Mutualista",
+    template: "%s | Lukess Home concept",
+    default: "Lukess Home — portfolio storefront concept",
   },
   description:
-    "Más de 10 años vistiendo a bolivianos con estilo. 3 puestos en el Mercado Mutualista. Camisas, pantalones, chaquetas y más. Calidad y precio justo.",
-  keywords: [
-    "ropa masculina santa cruz",
-    "tienda hombre mercado mutualista",
-    "camisas santa cruz",
-    "pantalones hombre bolivia",
-    "ropa masculina",
-    "tienda de ropa",
-    "Santa Cruz",
-    "Bolivia",
-    "Mercado Mutualista",
-    "chaquetas",
-    "gorras",
-    "moda hombre",
-    "Lukess Home",
-  ],
-  authors: [{ name: "Lukess Home" }],
-  creator: "Lukess Home",
-  publisher: "Lukess Home",
+    "Un concepto de tienda preparado para una propuesta que no llegó a contratarse. Productos, precios y datos de la tienda son ilustrativos; no se procesan pedidos.",
+  authors: [{ name: "Adrian Oliver" }],
+  creator: "Adrian Oliver",
+  publisher: "Adrian Oliver",
   formatDetection: {
     email: false,
     address: false,
     telephone: true,
   },
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://lukess-home.vercel.app"),
-  alternates: {
-    canonical: process.env.NEXT_PUBLIC_SITE_URL || "https://lukess-home.vercel.app",
-    languages: {
-      "es-BO": process.env.NEXT_PUBLIC_SITE_URL || "https://lukess-home.vercel.app",
-      "x-default": process.env.NEXT_PUBLIC_SITE_URL || "https://lukess-home.vercel.app",
-    },
-  },
+  metadataBase: new URL("https://www.adrianoliver.dev"),
+  alternates: { canonical: "/projects/lukess-home" },
   openGraph: {
-    title: "Lukess Home - Ropa Masculina en Santa Cruz | Mercado Mutualista",
+    title: "Lukess Home — uncommissioned storefront concept",
     description:
-      "Más de 10 años vistiendo a bolivianos con estilo. 3 puestos en el Mercado Mutualista. Camisas, pantalones, chaquetas y más.",
-    url: process.env.NEXT_PUBLIC_SITE_URL || "https://lukess-home.vercel.app",
-    siteName: "Lukess Home",
+      "A portfolio concept with sample products and prices. It was not commissioned and does not process orders.",
+    url: "https://www.adrianoliver.dev/projects/lukess-home",
+    siteName: "Adrian Oliver",
     locale: "es_BO",
     type: "website",
     images: [
@@ -77,19 +56,18 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Lukess Home - Ropa Masculina en Santa Cruz, Bolivia",
+        alt: "Lukess Home storefront proposal concept with sample data",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lukess Home - Ropa Masculina en Santa Cruz",
-    description:
-      "3 puestos en el Mercado Mutualista. Camisas, pantalones, chaquetas y más. Calidad y precio justo.",
+    title: "Lukess Home — storefront concept",
+    description: "Sample storefront concept; no live store or orders.",
     images: ["/og-image.png"],
   },
   robots: {
-    index: true,
+    index: false,
     follow: true,
     googleBot: {
       index: true,
@@ -159,3 +137,4 @@ export default function RootLayout({
     </html>
   );
 }
+

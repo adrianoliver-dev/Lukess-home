@@ -1,55 +1,30 @@
-# Lukess Home — E-commerce Platform
+# Lukess Home — storefront proposal concept
 
-A full-stack e-commerce platform built for a retail clothing brand in Santa Cruz de la Sierra, Bolivia.
-Developed as a solo project in 30 days.
+This repository contains an uncommissioned portfolio concept by Adrian Oliver. The proposal was not contracted or launched as a store.
 
-🔗 **Live Demo:** [lukess-home.vercel.app](https://lukess-home.vercel.app)
+All products, photos, prices, promotions, stock counts, addresses, phone numbers, policies, customer names, orders and sales shown here are illustrative. They do not describe a real retailer or its operations. Do not accept purchases, payments, reservations or customer data through this project.
 
-## Features
+The production hosts `store.adrianoliver.dev` and `lukess-home.vercel.app` redirect visitors to the public portfolio case study at [adrianoliver.dev](https://www.adrianoliver.dev/projects/lukess-home). The project is kept as source material for a design and engineering study.
 
-- Product catalog with filters (category, size, color)
-- Shopping cart with persistent state
-- Checkout flow with GPS-based delivery address
-- WhatsApp order confirmation integration
-- Transactional emails via Resend
-- Mobile-first responsive design
-- SEO optimized (metadata, sitemap, robots.txt)
-- Lighthouse Performance score 90+
+## Local development
 
-## Tech Stack
-
-| Layer | Technology |
-|---|---|
-| Framework | Next.js 15 (App Router) |
-| Language | TypeScript |
-| Database | Supabase (PostgreSQL) |
-| Auth | Supabase Auth |
-| Styling | Tailwind CSS v4 |
-| Email | Resend |
-| Deployment | Vercel |
-
-## Architecture
-
-- **App Router** with Server Components for data fetching
-- **Row Level Security (RLS)** on all Supabase tables
-- **Server Actions** for cart and checkout mutations
-- **Optimistic UI** for cart interactions
-
-## Getting Started
+The codebase includes storefront, cart, checkout and integration flows for demonstration and engineering review. Do not connect production payment, messaging, email or store data without a separate commissioned scope and explicit authorization.
 
 ```bash
-git clone https://github.com/adrianoliver-dev/lukess-home
-cd lukess-home
 npm install
-cp .env.example .env.local
-# Fill in your Supabase and Resend credentials
+# Add local environment values only if needed, and use sandbox credentials.
 npm run dev
-Environment Variables
-text
-NEXT_PUBLIC_SUPABASE_URL=
-NEXT_PUBLIC_SUPABASE_ANON_KEY=
-SUPABASE_SERVICE_ROLE_KEY=
-RESEND_API_KEY=
-Developer
-Adrian Oliver · adrianoliver.dev · Santa Cruz de la Sierra, Bolivia
+```
+
+## Stack
+
+- Next.js App Router and React
+- TypeScript
+- Supabase client and PostgreSQL integration code
+- Tailwind CSS
+- Resend and Stripe integration code
+
+## Portfolio context
+
+The visual and workflow decisions are discussed on Adrian's portfolio case page. The project has no client testimonial, verified sales result, live inventory, or store deployment.
 
